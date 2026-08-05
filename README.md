@@ -1,35 +1,9 @@
-# java-coursework
+# Java Coursework
 
-Consolidated collection. Subfolders:
+Collection of Java class exercises and lab assignments.
 
-- filling4/
-- rps/
-- Calculator1/
-- ContDemo2/
-- office/
-- ContDemo3/
-- Lamp/
-- filling/
-- SwapperDemo/
-- calculator/
-- LampDemo/
-- Rational/
-- ContDemo4/
-- USMoneyDemo/
-- DieTester/
-- calcTest/
-- filling2/
-- exercise3lab1/
-- exercise2lab1/
-- filling3/
-- Calculator01/
-- GuessingGame/
-- Die/
-- Calc/
-- project1lab1/
-- Swapper/
-- USMoney/
-- RationalTest/
-- LampTester/
-- ContDemo/
-- task1exercise1/
+## Overview
+Small Java programs covering topics like classes, loops, calculators, and lab exercises from coursework.
+
+## Contents
+Each subfolder contains one program from the coursework.
